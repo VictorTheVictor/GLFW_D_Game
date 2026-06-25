@@ -1,0 +1,15 @@
+name "d_glfw"
+
+dependency "derelict-glfw3" path="dependencies/DerelictGLFW3" version="*"
+dependency "derelict-gl3" path="dependencies/DerelictGL3" version="*"
+dependency "derelict-util" path="dependencies/DerelictUtil" version="*"
+dependency "derelict-assimp3" path="dependencies/DerelictASSIMP31" version="*"
+//dependency "derelict-assimp3" path="dependencies/DerelictASSIMP33" version="*"
+//dependency "bindbc-assimp" path="dependencies/bindbc-assimp" version="*"
+//dependency "bindbc-loader" path="dependencies/bindbc-loader" version="*"
+dependency "imageformats" path="dependencies/imageformats" version="*"
+
+subConfiguration "derelict-glfw3" "derelict-glfw3-static"
+
+libs "glfw3dll" platform="windows"
+libs "glfw3" platform="posix"

@@ -1,0 +1,11 @@
+{
+	"fileVersion": 1,
+	"versions": {
+		"bindbc-assimp": {"path":"dependencies/bindbc-assimp"},
+		"bindbc-loader": {"path":"dependencies/bindbc-loader"},
+		"derelict-gl3": {"path":"dependencies/DerelictGL3"},
+		"derelict-glfw3": {"path":"dependencies/DerelictGLFW3"},
+		"derelict-util": {"path":"dependencies/DerelictUtil"},
+		"imageformats": {"path":"dependencies/imageformats"}
+	}
+}
